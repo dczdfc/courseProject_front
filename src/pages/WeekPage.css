@@ -1,0 +1,54 @@
+.week-page {
+  min-height: 100vh;
+  background: #5d6f8c;
+  padding: 30px;
+  color: white;
+}
+
+.week-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.week-header button {
+  border: none;
+  padding: 12px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.week-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(7, 1fr);
+
+  gap: 16px;
+  margin-top: 30px;
+}
+
+.day-column {
+  background: white;
+  border-radius: 18px;
+  padding: 14px;
+  min-height: 500px;
+}
+
+.day-title {
+  color: black;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.day-date {
+  color: gray;
+  margin-bottom: 15px;
+}
+
+.week-task {
+  color: black;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
